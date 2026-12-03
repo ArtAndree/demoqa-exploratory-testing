@@ -4,6 +4,7 @@
 
 ## Состав проекта
 
+- [demoqa-exploratory-testing-final.pptx](demoqa-exploratory-testing-final.pptx) — презентация с результатами и выводами.
 - [docs/test-cases.md](docs/test-cases.md) — 14 тест-кейсов, ожидаемые и фактические результаты.
 - [docs/test-report.md](docs/test-report.md) — статистика, область проверки, выводы и рекомендации.
 - [docs/bug-report.md](docs/bug-report.md) — дефект пустой выдачи каталога (BR-01).
